@@ -6,6 +6,6 @@ Table of Contents
 * [[Background]]
 * [[Design Description]]
 * [[Results]]
-* [[Conclusion]]
+* [[Conclusions]]
 * [[Video Demonstration]]
 * [[Citations]]
