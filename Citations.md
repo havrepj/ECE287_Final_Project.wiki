@@ -1,8 +1,6 @@
 This is where you will find credit for any design elements we used from others
 
-<p> https://simplefpga.blogspot.com/2013/02/random-number-generator-in-verilog-fpga.html 
-Cite that has some lfsr code </p>
-<p> https://github.com/marcov/verilog/blob/master/lfsr.v </p>
+<p> https://vlsicoding.blogspot.com/2014/07/verilog-code-for-4-bit-linear-feedback-shift-register.html</p>
 
 Table of Contents
 * [[Home]] 
