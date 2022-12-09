@@ -14,7 +14,7 @@ The last major part of the project was the **timer**. A timer was needed in orde
 
 The combination of these three elements work together in order to create our game and function in the intended way. 
 
-![Full State Machine Image](https://imgur.com/aVlVYRN)
+!(https://imgur.com/aVlVYRN)
 
 
 Table of Contents
