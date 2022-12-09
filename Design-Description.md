@@ -1,4 +1,4 @@
-The overall design of this project consisted of three main parts. It consists of the linear-feedback shift register **(LFSR)**, the finite state machine **(FSM)**, and the timer. The development and the revision of these three components led to the creation of our project and the usability of our game.
+The overall design of this project consisted of three main parts. It consists of the linear-feedback shift register **(LFSR)**, the finite state machine **(FSM)**, and the **timer**. The development and the revision of these three components led to the creation of our project and the usability of our game.
 
 The first part was the **LFSR**. This would enable us to generate a random number in order for a different light to appear each time the light was pressed. We wanted to do a random number generator instead of a preset pattern for replay-ability. In addition, we decided that this might be more challenging to create an LFSR than to create a set pattern. 
 
@@ -10,7 +10,7 @@ The first part of the **FSM** is the module to tell the system to go to the next
 
 After this module was completed, the module to tell each state what to do was created. For example, the actual random number was taken. Another example is the point was added if they hit the button on time. These two modules correlated to each other in order to create the **FSM**. 
 
-The last major part of the project was the timer. A timer was needed in order to keep track of how much time had passed. This was needed to know when a miss needed to be record if the user took too long to hit a button. This module was created and the instantiated to be passed into the **FSM**. This module had a variable SLOW_CLOCK which was the "counter". We then changed the value in the if statement to determine how long the timer would be before the next state would be initiated. When this time was reached, the SLOW_CLOCK was set equal to the DONE_CLOCK which initiated the next state and repeated the clock process. 
+The last major part of the project was the **timer**. A timer was needed in order to keep track of how much time had passed. This was needed to know when a miss needed to be record if the user took too long to hit a button. This module was created and the instantiated to be passed into the **FSM**. This module had a variable SLOW_CLOCK which was the "counter". We then changed the value in the if statement to determine how long the timer would be before the next state would be initiated. When this time was reached, the SLOW_CLOCK was set equal to the DONE_CLOCK which initiated the next state and repeated the clock process. 
 
 The combination of these three elements work together in order to create our game and function in the intended way. 
 
